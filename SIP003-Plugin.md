@@ -3,7 +3,7 @@ Up from version 1.8.0.
 
 ## Embed plugins
 
-- [simple-ofbs](https://github.com/shadowsocks/simple-obfs)
+- [simple-obfs](https://github.com/shadowsocks/simple-obfs)
 - [kcptun](https://github.com/shadowsocks/kcptun)
 
 The `Plugin` field should be given `simple-obfs` or `kcptun`.
