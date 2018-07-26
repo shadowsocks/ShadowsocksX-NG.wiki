@@ -6,7 +6,7 @@ Up from version 1.8.0.
 - [simple-ofbs](https://github.com/shadowsocks/simple-obfs)
 - [kcptun](https://github.com/shadowsocks/kcptun)
 
-The `Plugin` field should be given `simple-ofbs` or `kcptun`.
+The `Plugin` field should be given `simple-obfs` or `kcptun`.
 
 Please reference the home page of the plugins for how to configure `Plugin Opts`.
 
