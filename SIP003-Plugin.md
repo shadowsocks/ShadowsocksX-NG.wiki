@@ -13,7 +13,7 @@ Please reference the home page of the plugins for how to configure `Plugin Opts`
 
 ## How to add custom plugins
 
-Copy or link your plugin executable file to the directory: "~/Library/Application Support/ShadowsocksX-NG/plugins".
+Copy or link your plugin executable file to the folder: `~/Library/Application Support/ShadowsocksX-NG/plugins/`.
 The `Plugin` field should be the filename in plugins directory.
 
 Ref: [SIP003](https://github.com/shadowsocks/shadowsocks-org/issues/28)
