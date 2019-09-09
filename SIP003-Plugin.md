@@ -4,7 +4,7 @@ Up from version 1.8.0.
 ## Embed plugins
 
 - [simple-obfs](https://github.com/shadowsocks/simple-obfs)
-- [kcptun](https://github.com/shadowsocks/kcptun)
+- [kcptun](https://github.com/xtaci/kcptun)
 - [v2ray-plugin](https://github.com/shadowsocks/v2ray-plugin) (up from v1.9.0)
 
 The `Plugin` field should be given `simple-obfs`, `kcptun` or `v2ray-plugin`.
