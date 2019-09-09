@@ -9,7 +9,16 @@ Up from version 1.8.0.
 
 The `Plugin` field should be given `simple-obfs`, `kcptun` or `v2ray-plugin`.
 
-Please reference the home page of the plugins for how to configure `Plugin Opts`.
+## Plugin Opts
+
+SIP003 plugin options should be in a formatted string. An example is `obfs=http;obfs-host=www.baidu.com` where semicolons, equal signs and backslashes MUST be escaped with a backslash.
+
+Examples:
+- kcptun: `crypt=aes;mode=fast`
+- simple-obfs: `obfs=http;obfs-host=www.baidu.com`
+- v2ray-plugin: `tls;host=mydomain.me`
+
+Please reference the home page of the plugins for how to configure `Plugin Opts` in detail.
 
 ## How to add custom plugins
 
