@@ -24,3 +24,9 @@ rm -rf ~/Library/LaunchAgents/com.qiuyuzhou.shadowsocksX-NG.*.plist
 rm -rf ~/.ShadowsocksX-NG/
 sudo rm -rf /Library/Application Support/ShadowsocksX-NG/
 ```
+
+## 3. How to set encrypt method to be `none`?
+
+The project `shadowsocks-libev` which the `ShadowsocksX-NG` depend on does not support encrypt method `none`.
+
+
