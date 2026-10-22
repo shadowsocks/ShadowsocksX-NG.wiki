@@ -4,7 +4,7 @@
 
 ### Project status
 
-ShadowsocksX-NG 1.x is no longer maintained. See the [project update](https://github.com/shadowsocks/ShadowsocksX-NG/discussions/1514).
+ShadowsocksX-NG 1.x is no longer maintained. See the [project update](https://github.com/shadowsocks/ShadowsocksX-NG/discussions/1514). ShadowsocksX-NG 2 is currently in alpha testing.
 
 ### About this project
 
@@ -22,7 +22,7 @@ If you provide a subscription service and want to make it compatible with this a
 
 ### 项目状态
 
-ShadowsocksX-NG 1.x 已停止维护，详情请见[项目公告](https://github.com/shadowsocks/ShadowsocksX-NG/discussions/1514)。
+ShadowsocksX-NG 1.x 已停止维护，详情请见[项目公告](https://github.com/shadowsocks/ShadowsocksX-NG/discussions/1514)。ShadowsocksX-NG 2 目前正在进行 Alpha 测试。
 
 ### 关于本项目
 
