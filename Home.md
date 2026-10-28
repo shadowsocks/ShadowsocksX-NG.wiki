@@ -8,7 +8,9 @@ ShadowsocksX-NG 1.x is no longer maintained. See the [project update](https://gi
 
 ### About this project
 
-This Wiki is for the open-source ShadowsocksX-NG app repository. It is not the official website of any proxy server provider. This project does not provide, sell, or operate proxy servers or subscription services.
+This Wiki is for the open-source ShadowsocksX-NG app repository. 
+It is not the official website of any proxy server provider. 
+**This project does not provide, sell, or operate proxy servers or subscription services.**
 
 ### Find help
 
@@ -26,7 +28,8 @@ ShadowsocksX-NG 1.x 已停止维护，详情请见[项目公告](https://github.
 
 ### 关于本项目
 
-本 Wiki 面向开源 ShadowsocksX-NG 客户端仓库的用户，不是任何代理服务器供应商的官方网站。本项目不提供、销售或运营代理服务器及订阅服务。
+本 Wiki 面向开源 ShadowsocksX-NG 客户端仓库的用户，不是任何代理服务器供应商的官方网站。
+**本项目不提供、销售或运营代理服务器及订阅服务。**
 
 ### 如何查找帮助
 
